@@ -1,4 +1,14 @@
+#Permitir: @@||URL^$important
+
+#Bloquear: ||URL^
+
+
+
 #Mi lista
 
 #Google
 @@||forms.gle^$important
+
+
+#Ramdon
+@@||knownity.es^$important
