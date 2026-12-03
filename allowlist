@@ -8,11 +8,12 @@
 
 
 #Random
-@@||knowunity.es^$important
-@@||auth.knowunity.com^$important
 @@||apiedge-eu-central-1.knowunity.com^$important
+@@||auth.knowunity.com^$important
 @@||content-eu-central-1.knowunity.com^$important
+@@||knowunity.es^$important
 @@||static.knowunity.com^$important
+@@||store-cdn.djiits.com^$important
 
 #NAS
 @@||api-eur.ugnas.com^$important
