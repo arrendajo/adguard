@@ -12,6 +12,9 @@
 @@||covers.feedbooks.net^$important
 @@||r.cantook.com^$important
 
+#Movil
+@@||cdn-us1.bereal.network^$important
+
 #Random
 @@||apiedge-eu-central-1.knowunity.com^$important
 @@||auth.knowunity.com^$important
@@ -32,6 +35,9 @@
 #Games
 @@||api.thebackend.io^$important
 @@||auth.thebackend.io^$important
+@@||page.tlauncher.org^$important
+@@||repo.tlauncher.org^$important
+@@||resource.tlauncher.org^$important
 @@||sdk-log.thebackend.io^$important
 @@||steamunlocked.org^$important
 
@@ -41,3 +47,8 @@
 #Amazon
 @@||link.amazon^$important
 @@||amzlinks.in^$important
+
+#TV
+@@||lcprd1.samsungcloudsolution.net^$important
+@@||osb-apps.samsungqbe.com^$important
+@@||sas.samsungcloudsolution.com^$important
