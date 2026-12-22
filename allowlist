@@ -38,6 +38,9 @@
 
 #Movil
 @@||cdn-us1.bereal.network^$important
+!Xiaomi
+@@||h3.market.xiaomi.com^$important
+@@||i3.market.xiaomi.com^$important
 
 #NAS
 @@||api-eur.ugnas.com^$important
