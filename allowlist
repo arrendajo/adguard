@@ -37,7 +37,6 @@
 @@||r.cantook.com^$important
 
 #Movil
-@@||cdn-us1.bereal.network^$important
 !Xiaomi
 @@||h3.market.xiaomi.com^$important
 @@||i3.market.xiaomi.com^$important
@@ -78,6 +77,12 @@
 @@||www.honeygain.com^$important
 
 #Redes Sociales
+!BeReal
+@@||cdn-us1.bereal.network^$important
+!Instagram
+@@||l.instagram.com^$important
+!Retro
+@@||media.retro-cdn.com^$important
 !Tiktok
 @@||frontier16-normal-no1a.tiktokv.eu^$important
 @@||libra32-normal-no1a.tiktokv.eu^$important
@@ -97,10 +102,6 @@
 @@||tnc16-normal-no1a.tiktokv.eu^$important
 @@||tnc19-normal-useastred.tiktokv.eu^$important
 @@||v45.tiktokcdn-eu.com^$important
-!Instagram
-@@||l.instagram.com^$important
-!Retro
-@@||media.retro-cdn.com^$important
 
 #Streaming
 !Netflix
