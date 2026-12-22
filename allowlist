@@ -101,8 +101,13 @@
 
 #Streaming
 !Netflix
-@@||ipv4-c031-mad004-ix.1.oca.nflxvideo.net^$important
+@@||ipv4-c001-zaz001-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c003-mad001-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c003-zaz001-digies-isp.1.oca.nflxvideo.net^$important
 @@||ipv4-c004-mad001-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c004-mad002-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c031-mad004-ix.1.oca.nflxvideo.net^$important
+
 
 #TV
 @@||lcprd1.samsungcloudsolution.net^$important
