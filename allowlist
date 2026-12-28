@@ -76,6 +76,7 @@
 @@||content-loader.com^$important
 @@||contentful.harrypotter.com^$important
 @@||error-report.com^$important
+@@||events.eneba.com^$important
 @@||fb.content-loader.com^$important
 @@||font-public.canva.com^$important
 @@||www.harrypotter.com^$important
@@ -135,12 +136,24 @@
 
 #Streaming
 !Netflix
+@@||ipv4-c001-mad002-digies-isp.1.oca.nflxvideo.net^$important
 @@||ipv4-c001-zaz001-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c002-mad001-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c002-zaz001-digies-isp.1.oca.nflxvideo.net^$important
 @@||ipv4-c003-mad001-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c003-mad002-digies-isp.1.oca.nflxvideo.net^$important
 @@||ipv4-c003-zaz001-digies-isp.1.oca.nflxvideo.net^$important
 @@||ipv4-c004-mad001-digies-isp.1.oca.nflxvideo.net^$important
 @@||ipv4-c004-mad002-digies-isp.1.oca.nflxvideo.net^$important
+@@||ipv4-c006-mad001-digies-isp.1.oca.nflxvideo.net^$important
 @@||ipv4-c031-mad004-ix.1.oca.nflxvideo.net^$important
+@@||ipv4-c092-mad001-ix.1.oca.nflxvideo.net^$important
+
+
+
+
+
+
 
 
 #TV
